@@ -1,0 +1,25 @@
+POST _bulk
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "EC2", "resource_type": "ec2_instance", "instance_type": "t3.micro", "hourly_price": 0.0104, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "EC2", "resource_type": "ec2_instnace", "instance_type": "t3.small", "hourly_price": 0.0208, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "EC2", "resource_type": "ec2_instance", "instance_type": "m5.large", "hourly_price": 0.096, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "EC2", "resource_type": "instance", "instance_type": "m5.xlarge", "hourly_price": 0.192, "currency": "USD" }
+
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "RDS", "resource_type": "db_instance", "instance_type": "db.t3.micro", "hourly_price": 0.017, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "RDS", "resource_type": "db_instance", "instance_type": "db.t3.small", "hourly_price": 0.034, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "RDS", "resource_type": "db_instance", "instance_type": "db.m5.large", "hourly_price": 0.192, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "RDS", "resource_type": "db_instance", "instance_type": "db.r6g.large", "hourly_price": 0.238, "currency": "USD" }
+
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "EBS", "resource_type": "volume", "volume_type": "gp2", "monthly_price_per_gb": 0.10, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "EBS", "resource_type": "volume", "volume_type": "gp3", "monthly_price_per_gb": 0.08, "currency": "USD" }
+{ "index": { "_index": "cloud-static-pricing" } }
+{ "service": "EBS", "resource_type": "volume", "volume_type": "io1", "monthly_price_per_gb": 0.125, "currency": "USD" }
