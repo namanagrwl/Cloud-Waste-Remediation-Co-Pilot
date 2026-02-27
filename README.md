@@ -53,12 +53,13 @@ python -m uvicorn rds_runner:app --host 0.0.0.0 --port 8002 --reload
 
 ## Architecture
 ```text
-Opra Agent -> Elastic Detection Tools (ESQL/Fleet integrations)
-           -> findings + user confirmation
-           -> remediation tool
-           -> workflow
-           -> AWS runner API
-           -> AWS action execution
+ Agent (Opra) → Detection Tools (read Elastic)
+                        ↓
+              Presents findings + asks confirmation
+                        ↓
+             Remediation Tool (triggers workflow)
+                        ↓
+                Runner executes against AWS
 ```
 
 ## EC2 API
