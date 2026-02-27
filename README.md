@@ -21,7 +21,7 @@ Runner services in this repo:
 - RDS runner: validate/stop instances
 
 ## Demo Video
-- [Watch demo](./assets/demo.mp4)
+- [Watch demo](https://drive.google.com/file/d/1T2cuaZqE7oHvuHgqRD86C8P-KhVDm4Wi/view?usp=sharing)
 
 ## Prerequisites
 - Python 3.9+
