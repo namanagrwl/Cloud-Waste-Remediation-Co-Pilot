@@ -167,3 +167,6 @@ steps:
 ## Notes
 - For production, prefer running behind private networking and an auth layer (API key or mTLS).
 - `dry_run=true` is recommended when first wiring a workflow.
+
+## License
+This project is licensed under the MIT License - see [LICENSE](./LICENSE).
